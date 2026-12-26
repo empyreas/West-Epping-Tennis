@@ -1,0 +1,13 @@
+curl --compressed 'https://play.tennis.com.au/v0/VenueBooking/WestEppingParkTennisCourts/GetVenueSessions?resourceID=f26fdb33-4a4a-4646-a453-0b1406035424&startDate=2026-12-26&endDate=2027-01-01&roleId=&_=1798275425422' \
+-X 'GET' \
+-H 'Accept: */*' \
+-H 'Sec-Fetch-Site: same-origin' \
+-H 'Cookie: cf_clearance=CqcDSVIJpQ90KP6LWtNmGVKOqWq77e7EEx4t2TToFnY4VlQfIp-MkPU_ztO5OD4Euahg_Ii2f8zeI6DUe6iAbTJ8Q-UocmaWY3VJ2YGlk0-jrGv6A9fYaSn3kSy2KL3Rwlh22SPRsbd8oe5XYT5sglrJC0ZWgkl6evJmKhgaMVTgt-arj2CO4-L8IxjgWo3Cr65RZ4Cnbdd9wlgGydqgJxtzaBGCkixMatL7Mmy0Yf05nyPJ1yHVjSxdHi-AHLN39PAt3lAblXE5UkgFWmbrlYDI5Vxap_Z0EfewK6IcfepXF8GZEb8SLK6e68xanv4N9NNWdojn4_A-KwW2uEUUWSmBJjs9q-OHYYDHJb1g0SG29QdG4RT0ny7eHvnL_4zS1_Qwpd1yFloP3McjKE1iU-jiP10j0HAh8BqBmRT762ClEgYJIDxKHZsXzsBhfUZIZhGryi64J3KzyUTBnUrdtGvZvdXiNanDil6XXoY1Li0hDuo8TvrZNxmCFmnjQ5M2OuKszLIwK7vejem6quXHvM9gsTcXMnnzCuUVpNpSrufREm1dc3KG7GGFfryoQqkVfjn8dyHDpJNVNnK4x6pJg05mPXWHX-C3oNpRj9m-yar1qgAk5OJLxCRav9RWB7x1EZLb83Nx5UWxfES0rNl_xv75sT_Qfx52l_D7LLOikPbFx2lOrP3QW4h6_VgYBrDqxyFZ-MTOdmBdpivaOVZz1dME_ystnV0k4ECfEUCEAoZH_vaSoUasuDBWwejGE7Yu29blh2A3FBmeQ14EDse4Tq6EU0YdB2XwBgz19qO2XR1MEU4XGsZ_pfMCOYF4QUq4g09iXprCwJq4gJVgeHORhOZiB-dCtZz0l5HTb20_aMro4wHvq17_JQ029vx2S8hDAbW1RjIctVW27fbMkZJxntATXfd6FIFZa85KsDcOLkE9GInsiLTSiQVwXeFI05J2CWLl_gDWmWg8LnxewrZu3gwQYPN54nYdRTAl4Sb_3G69N4G4ZW96Vo11DfZ-NptInRpz6wkDUY6uqg; osano_consentmanager=ZZDWX08NLXiJUAZejMM1Tbi4j-uxeAHmjxTLyLN8KCUiN1D3klatBxXiurHmaaZU2z598ZTcmE1wl5z1g7qyBw_D41Nej2dumYPKWziBI0CIpS9vutCMHlAE3gcr3IJ7nqADG9IQdexgolS4p4MA1YkYWEmOflM9rqtF-Q16v3PHNz50y8tWFTgiqaZ6c9Z4rI2omLdiLkF4OPLIvm7CY6quklX2XYK5RWfm67QshL-hk54u12Cg_So-XFkWEwAuEnj-hQhVXt9mYGO0wyNOQlhvT4zaaxWLMVf9lz8arVPxzZCYv9Tcn1zS6GdnpWKG; osano_consentmanager_uuid=6875a720-75c9-46dc-b430-de347a2f84d3; __RequestVerificationToken=K6aJf4CN3WdKTvrgUIhVycQHA0TrpZrQJN5ncpCzWwjyothd2H0-HgXjk-phWbYvwW36sEdWL06m90WJD8ajK4TAQX4d86CJqJSJen9PrwM1; __cf_bm=nddVOQNEubu3B0Ofypx_ZjNGITgi8jsKlQgUYJCBrMU-1798274602.0755053-1.0.1.1-oBLNfoL24J.OhgXvhA1PB3A2u1TKf2vTsbWMajIP4jTxURH8DuMQN8u14wxLGLnoB7GlIgG2epVvkYb60Ct5kB34TJOG7Kbt4lyd5lslOTJrTWE_g8OSydL.JJ04rgsp; lastVenue=WestEppingParkTennisCourts' \
+-H 'Referer: https://play.tennis.com.au/WestEppingParkTennisCourts/Booking/bookbycourt' \
+-H 'Sec-Fetch-Dest: empty' \
+-H 'Sec-Fetch-Mode: cors' \
+-H 'Accept-Language: en-AU,en;q=0.9' \
+-H 'Accept-Encoding: gzip, deflate, br, zstd' \
+-H 'User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.0 Safari/605.1.15' \
+-H 'X-Requested-With: XMLHttpRequest' \
+-H 'Priority: u=3, i' | python3 -m json.tool > 01_raw/GetVenueSessions.json
