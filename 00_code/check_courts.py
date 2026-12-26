@@ -105,6 +105,8 @@ def fetch_sessions(resource_id, start_date, end_date):
                 "--max-time",
                 "30",
                 "--header",
+                "User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+                "--header",
                 f"Referer: {BOOKING_URL}",
                 "--header",
                 "X-Requested-With: XMLHttpRequest",
