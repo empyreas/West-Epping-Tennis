@@ -1,0 +1,22 @@
+name: Run Python Script
+
+on:
+  workflow_dispatch: # Enables the manual "Run" button in the GitHub app/website
+
+jobs:
+  run-script:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run script
+        run: python 00_code/check_courts.py
